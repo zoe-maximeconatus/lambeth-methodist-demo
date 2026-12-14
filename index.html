@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lambeth Methodist Circuit (demo)</title>
+<meta name="claude:search" content="A demo website for the Lambeth Methodist Circuit, nine Methodist churches across Lambeth (Brixton Hill, Clapham, Lambeth Walk, Mostyn Road, Railton Road, Springfield, Stockwell, Streatham, Tulse Hill), leading with Christmas services across the Circuit, a Sunday by Sunday preaching plan, church directory, community projects, ministers and the circuit newsletter. Methodist red and gold with glass panels and serif headlines, built on the Vim Sophia church kit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#fbf6f6;--ink:#1d1114;--mut:#55474b;--line:#efe3e5;--deep:#3a0711;--red:#c8102e;--gold:#f2b632;--card:#fff;--shadow:0 1px 2px rgba(58,7,17,.05),0 14px 40px rgba(58,7,17,.08)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17.5px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(36px,5vw,56px);margin-bottom:14px}
+h3{font-size:27px}
+a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:99px;font:600 15px "Source Sans 3",sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.gold{background:var(--gold);color:#2a1300;box-shadow:0 8px 24px rgba(242,182,50,.4)}
+.ghost{border-color:rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
+.dark{background:var(--deep);color:#fff}
+.red{background:var(--red);color:#fff;box-shadow:0 8px 24px rgba(200,16,46,.3)}
+.line{background:#fff;color:var(--red);border-color:var(--line)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.demo{background:#1a0307;color:#f3d9de;font-size:13px;text-align:center;padding:7px 12px}.demo b{color:var(--gold);font-weight:600}
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.84);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:18px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo img{width:48px;height:48px;border-radius:0;object-fit:contain;background:transparent}
+.logo b{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:25px;line-height:1;display:block}
+.logo small{display:block;font-size:12.5px;color:var(--mut);margin-top:3px}
+.nav{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none;align-items:center}
+.nav a{flex:none;text-decoration:none;font-size:14.5px;font-weight:500;padding:9px 12px;border-radius:99px;color:var(--mut);transition:color .2s,background .2s}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+.nav .btn{color:#fff;margin-left:8px;min-height:42px;padding:0 20px}
+@media(max-width:860px){.bar .wrap{flex-wrap:wrap;gap:2px;padding-top:10px}.nav{margin-left:0;width:100%;padding-bottom:8px}}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--deep);min-height:min(90vh,800px);display:flex;align-items:flex-end}
+.mosaic{position:absolute;inset:-2px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:3px}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05)}
+.hero .shade{position:absolute;inset:0;background:radial-gradient(70% 70% at 80% 30%,rgba(242,182,50,.18),transparent 60%),linear-gradient(180deg,rgba(40,3,10,.55) 0%,rgba(40,3,10,.62) 40%,rgba(30,2,8,.93) 100%)}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:end;padding-block:130px 60px}
+.eyebrow{font-size:14.5px;color:#f6dde2;display:flex;align-items:center;gap:10px}
+.eyebrow i{width:28px;height:1px;background:var(--gold);display:inline-block}
+.hero h1{font-size:clamp(48px,7vw,90px);margin:16px 0 18px}
+.hero h1 em{color:var(--gold);font-family:"Libre Caslon Text",Georgia,serif;font-style:italic;font-size:.9em}
+.hero p{font-size:19px;max-width:33em;margin:0 0 28px;color:#f6dde2}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.glass{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border-radius:24px;padding:26px 28px;box-shadow:0 20px 60px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.22)}
+.xmas{padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,rgba(242,182,50,.38),rgba(242,182,50,.12));border:1px solid rgba(242,182,50,.65)}
+.xmas b{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:clamp(26px,2.6vw,32px);line-height:1.1}
+.xmas b strong{font-weight:700;white-space:nowrap}
+.xmas .xr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 16px;margin-top:6px}
+.xmas span{color:var(--gold);font-weight:600;font-size:16px}
+.xmas .xt{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(40px,4vw,54px);line-height:1}
+.xlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+.xlist li{display:flex;justify-content:space-between;gap:8px;border-top:1px solid rgba(255,255,255,.18);padding-top:6px}
+.xlist em{font-style:normal;color:#ffe2a3;font-weight:600}
+.hg-k{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(32px,3.4vw,44px);line-height:1;margin:22px 0 4px}
+.hsun{font-size:16px;color:#f6dde2;margin:0!important}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:100px}}
+@media(max-width:460px){.xlist{grid-template-columns:1fr}}
+
+/* sections */
+.sec{padding:96px 0}
+.soft{background:var(--soft)}
+.lead{font-size:18.5px;color:var(--mut);max-width:40em;margin:0 0 34px}
+.band{height:6px;border-radius:99px;background:linear-gradient(90deg,var(--red),var(--gold));margin-bottom:22px;width:64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(58,7,17,.05),0 22px 50px rgba(58,7,17,.12)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;border-radius:99px;padding:4px 12px;background:color-mix(in srgb,var(--c,#c8102e) 12%,#fff);color:color-mix(in srgb,var(--c,#c8102e) 80%,#000);border:1px solid color-mix(in srgb,var(--c,#c8102e) 25%,transparent)}
+.todo{display:inline-block;border:1px dashed #c98a12;color:#8a5b12;border-radius:8px;padding:2px 10px;font-size:13px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+.chips button{min-height:40px;padding:0 15px;border-radius:99px;border:1px solid var(--line);background:#fff;font:600 14px "Source Sans 3",sans-serif;color:var(--mut);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s}
+.chips button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chips button[aria-pressed=true]{background:var(--c,#3a0711);border-color:var(--c,#3a0711);color:#fff}
+.chips button[aria-pressed=true] i{background:#fff}
+
+/* christmas */
+.xsec{background:radial-gradient(60% 60% at 100% 0%,rgba(242,182,50,.16),transparent 60%),linear-gradient(180deg,#fff7f0,#fff)}
+.xday{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px;margin-bottom:48px}
+.xd{border-radius:20px;padding:20px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 92%,#000),color-mix(in srgb,var(--c) 70%,#000));color:#fff;position:relative;overflow:hidden;box-shadow:0 14px 34px color-mix(in srgb,var(--c) 30%,transparent)}
+.xd::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.14)}
+.xd b{display:block;font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:44px;line-height:1}
+.xd span{display:block;font-weight:700;font-size:18px;margin-top:8px}.xd small{display:block;font-size:14px;opacity:.9}
+.day h3{font-family:"Source Sans 3",sans-serif;font-size:14px;font-weight:700;color:var(--red);margin:30px 0 10px;letter-spacing:.02em}
+.ev{--t:color-mix(in srgb,var(--c) 10%,#fff);display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--t);border:1px solid color-mix(in srgb,var(--c) 26%,transparent);border-radius:18px;padding:12px 16px 12px 12px;margin-bottom:10px;transition:transform .2s,box-shadow .2s}
+.ev:hover{transform:translateY(-1px);box-shadow:0 10px 28px color-mix(in srgb,var(--c) 18%,transparent)}
+.ev .d{background:var(--c);color:#fff;border-radius:14px;text-align:center;padding:9px 0 8px;line-height:1.05}
+.ev .d b{display:block;font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:22px;white-space:nowrap}
+.ev .d small{font-size:12px;font-weight:700;opacity:.9;display:block;margin-top:3px}
+.ev .t{font-size:20px;font-weight:700;line-height:1.25}
+.ev .m{font-size:15.5px;color:var(--ink);opacity:.8;margin-top:2px}
+.ev a{font-size:15px;font-weight:600;color:var(--c);white-space:nowrap;text-decoration:none;background:#fff;border:1px solid color-mix(in srgb,var(--c) 30%,transparent);border-radius:99px;padding:9px 16px}
+.ev a:hover{background:var(--c);color:#fff}
+.ev.x{--t:color-mix(in srgb,var(--c) 16%,#fff)}
+@media(max-width:600px){.ev{grid-template-columns:80px minmax(0,1fr);gap:14px}.ev .t{font-size:18px}.ev a{grid-column:2;justify-self:start}}
+
+/* sundays */
+.sunhead{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.sunhead .big{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(28px,3.4vw,40px);line-height:1.1}
+.sunhead small{display:block;color:var(--mut);font-size:15px;font-weight:600}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.sc{border-radius:18px;padding:18px 20px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);display:grid;gap:4px;align-content:start}
+.sc .ch{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.sc .ch i{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.sc .tm{font-family:"Libre Caslon Display",Georgia,serif;font-size:32px;line-height:1.05;color:var(--c)}
+.sc .who{font-size:16px;color:var(--ink)}
+.sc .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.sc.none{background:var(--soft);box-shadow:none}.sc.none .tm{font-size:20px;color:var(--mut);font-family:"Source Sans 3",sans-serif;font-weight:600}
+.sun-nav{display:flex;gap:8px}.sun-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;cursor:pointer;color:var(--deep)}.sun-nav button:disabled{opacity:.35;cursor:default}
+
+/* churches */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.cc{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.cc .ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.cc .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.cc:hover .ph img{transform:scale(1.04)}
+.cc .ph span{position:absolute;left:14px;bottom:14px;background:var(--c);color:#fff;font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.cc .bd{padding:22px 24px 24px;display:grid;gap:8px;flex:1}
+.cc h3{font-size:26px}
+.cc .tm{font-family:"Libre Caslon Display",Georgia,serif;font-size:30px;color:var(--c);line-height:1}
+.cc .tm small{font-family:"Source Sans 3",sans-serif;font-size:15px;color:var(--mut);font-weight:600;margin-left:6px}
+.cc p{margin:0;color:var(--mut);font-size:16px}
+.cc .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.cc .acts a{font-size:14.5px;font-weight:600;text-decoration:none;border-radius:99px;padding:8px 14px;border:1px solid color-mix(in srgb,var(--c) 30%,transparent);color:color-mix(in srgb,var(--c) 85%,#000);background:color-mix(in srgb,var(--c) 7%,#fff)}
+.cc .acts a:first-child{background:var(--c);color:#fff;border-color:var(--c)}
+
+/* about */
+.about{position:relative;color:#fff;overflow:hidden;background:var(--deep);padding:104px 0}
+.about .abg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about .ashade{position:absolute;inset:0;background:linear-gradient(100deg,rgba(40,3,10,.95) 0%,rgba(40,3,10,.86) 52%,rgba(40,3,10,.6) 100%)}
+.about .wrap{position:relative}
+.about .lead{color:#f6dde2}
+.asplit{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+@media(max-width:900px){.asplit{grid-template-columns:1fr}}
+.pgrid{display:grid;gap:14px}
+.pil{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 18px;align-items:center;padding:18px 22px}
+.pn{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--c);color:#2a0308;grid-row:span 2}
+.pil h3{font-size:26px}.pil p{margin:0;color:#f6dde2;font-size:17px}
+.show{position:relative;margin:0;aspect-ratio:4/5;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18)}
+.show img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.show img.on{opacity:1;animation:kb 7s ease-out forwards}@keyframes kb{to{transform:scale(1)}}
+.dots{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:6px;background:rgba(20,2,6,.5);backdrop-filter:blur(8px);padding:7px 11px;border-radius:99px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.45);transition:background .3s,width .3s}.dots i.on{background:var(--gold);width:18px;border-radius:9px}
+
+/* community */
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.gc{padding:0;overflow:hidden}
+.gh{background:var(--c);color:#fff;padding:24px 26px 20px;position:relative;overflow:hidden}.gh::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.15)}
+.gh h3{font-size:27px;margin-bottom:6px;position:relative}.gh p{margin:0;font-weight:600;position:relative;color:rgba(255,255,255,.95)}
+.gb{padding:18px 26px 26px}.gb .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.gb p{margin:0;color:var(--mut);font-size:17px}
+.gb .cta{margin-top:14px;font-weight:700;color:color-mix(in srgb,var(--c) 85%,#000)}
+
+/* ministers */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px}
+.mc{padding:24px}
+.av{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-family:"Libre Caslon Display",Georgia,serif;font-size:24px;color:#fff;background:linear-gradient(135deg,var(--red),#7a0a1e);margin-bottom:14px}
+.mc h3{font-size:22px;margin-bottom:4px}.mc .r{color:var(--red);font-weight:700;font-size:14.5px}
+.mc .cs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.mc a{font-size:15px;font-weight:600;color:var(--red)}
+
+/* news */
+.news{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px;align-items:center}
+@media(max-width:860px){.news{grid-template-columns:1fr}}
+.cover{border-radius:20px;box-shadow:0 30px 70px rgba(20,10,40,.25);width:100%;max-width:380px;display:block;transform:rotate(-2deg)}
+.inside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0 26px}
+.inside span{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:16px}
+.inside i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+@media(max-width:520px){.inside{grid-template-columns:1fr}}
+.sub{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.sub input{flex:1 1 240px;font:16px "Source Sans 3",sans-serif;border:1px solid var(--line);border-radius:99px;padding:0 20px;min-height:48px;background:#fff}
+.ok{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0 0;font-size:15px}
+
+/* contact */
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.bigt{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0}
+
+/* behind the scenes */
+.bts{background:linear-gradient(135deg,#fff3c4,#ffe0ea 55%,#e5e9ff);padding:80px 0}
+.bts .tagx{display:inline-block;background:var(--deep);color:#fff;font-weight:700;font-size:13px;border-radius:99px;padding:5px 12px;margin-bottom:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:10px}
+.step{background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:24px;backdrop-filter:blur(8px)}
+.step b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;font-size:18px;margin-bottom:12px}
+.step h3{font-size:23px;margin-bottom:6px}.step p{margin:0;color:var(--mut);font-size:16.5px}
+
+.foot{background:#1a0307;color:#e9c9cf;padding:50px 0;font-size:14.5px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end}
+.foot b{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:26px;color:#fff}
+.foot .by{color:#fff}.foot .by span{color:var(--gold)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-repeat:no-repeat;background-position:calc(100% - 24px) 52%,calc(100% - 17px) 52%;background-size:7px 7px,7px 7px;padding-right:52px}
+</style>
+</head>
+<body>
+<div class="demo">Demo by <b>Vim Sophia</b> · built from the Circuit's current website and December newsletter</div>
+<header class="bar"><div class="wrap">
+ <a class="logo" href="#top"><img src="images/logo.png" alt="" width="48" height="48"><span><b>Lambeth Methodist</b><small>Nine churches across Lambeth</small></span></a>
+ <nav class="nav" aria-label="Main"><a href="#christmas">Christmas</a><a href="#churches">Our churches</a><a href="#sundays">Sundays</a><a href="#community">What's on</a><a href="#ministers">Ministers</a><a href="#news">News</a><a href="#contact">Contact</a><a class="btn red" href="#christmas">Christmas services</a></nav>
+</div></header>
+<main id="app"></main>
+<footer class="foot"><div class="wrap"><div><b>Lambeth Methodist Circuit</b><br><span id="ftA"></span><br><span id="ftD"></span></div><div class="by">Website by <span>Vim Sophia</span></div></div></footer>
+<script>
+{
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=s=>document.querySelector(s);
+const DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const ord=n=>{const s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+const parse=s=>{const p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2])};
+const long=s=>{const d=parse(s);return DAYS[d.getDay()]+" "+ord(d.getDate())+" "+MON[d.getMonth()]};
+const t12=s=>{if(!s)return"";let[h,m]=s.split(":").map(Number);const ap=h>=12?"pm":"am";h=h%12||12;return h+(m?":"+String(m).padStart(2,"0"):"")+ap};
+const todo=t=>`<span class="todo">To add: ${esc(t)}</span>`;
+const ico=p=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const I={church:ico('<path d="M12 2v4M10 4h4"/><path d="M5 21V11l7-5 7 5v10"/><path d="M10 21v-5h4v5"/>'),hand:ico('<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>'),people:ico('<circle cx="9" cy="7" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M16 4.5a3 3 0 0 1 0 5.5M21 20c0-2.8-1.5-4.8-3.5-5.6"/>')};
+let C,CH={},xf="all",si=0;
+const today=new Date();today.setHours(0,0,0,0);
+const lead=n=>C.leaders[n]||n.toLowerCase().replace(/(^|[\s-])\S/g,x=>x.toUpperCase());
+const map=a=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(a);
+function gcal(e){const ch=CH[e.at];const f=(d,t)=>d.replace(/-/g,"")+"T"+t.replace(":","")+"00";let ed=e.date;if(e.end<e.start){const d=parse(e.date);d.setDate(d.getDate()+1);ed=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+ return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(e.title+" at "+ch.full)+"&dates="+f(e.date,e.start)+"/"+f(ed,e.end)+"&ctz=Europe/London&location="+encodeURIComponent(ch.address)}
+
+function hero(c){const x=c.special,xd=c.christmas.filter(e=>e.xday);
+ const lb=esc(x.label).replace(esc(x.highlight),`<strong>${esc(x.highlight)}</strong>`);
+ return `<section class="hero" id="top"><div class="mosaic">${c.churches.map(ch=>`<img src="${esc(ch.photo)}" alt="">`).join("")}</div><div class="shade"></div>
+ <div class="wrap"><div><div class="eyebrow"><i></i><span>${esc(c.circuit.denomination)}</span></div>
+  <h1>${esc(c.circuit.tagline).replace(esc(c.circuit.highlight),`<em>${esc(c.circuit.highlight)}</em>`)}</h1>
+  <p>${esc(c.circuit.intro)}</p>
+  <div class="btns"><a class="btn gold" href="#christmas">See Christmas services</a><a class="btn ghost" href="#churches">Find a church near you</a></div></div>
+ <aside class="glass" aria-label="Christmas Day"><div class="xmas"><b>${lb}</b><div class="xr"><span>${esc(x.date)} · ${esc(x.sub)}</span><div class="xt">${esc(x.time)}</div></div>
+  <ul class="xlist">${xd.map(e=>`<li><span style="color:#fff;font-weight:600">${esc(CH[e.at].name)}${e.with?" ("+e.with.map(w=>CH[w].name).join(", ")+")":""}</span><em>${t12(e.start)}</em></li>`).join("")}</ul></div>
+  <p class="hg-k">Every Sunday</p><p class="hsun">Worship at 10am, 10:30am or 11am, depending on your church. <a href="#sundays" style="color:var(--gold);font-weight:600">See this Sunday</a></p></aside>
+ </div></section>`}
+
+function christmas(c){const xd=c.christmas.filter(e=>e.xday);
+ return `<section class="sec xsec" id="christmas"><div class="wrap"><div class="band"></div><h2>Christmas across the Circuit</h2>
+ <p class="lead">Carols, Christingle, Christmas Eve communion and Christmas Day at every church. Everyone is welcome: bring your family and friends. Tap any service to add it to your calendar.</p>
+ <div class="xday">${xd.map(e=>`<div class="xd" style="--c:${CH[e.at].color}"><small>Christmas Day</small><b>${t12(e.start)}</b><span>${esc(CH[e.at].name)}</span><small>${esc(e.title)}${e.with?" · with "+e.with.map(w=>CH[w].name).join(", "):""}</small></div>`).join("")}</div>
+ <div class="chips" id="xchips" role="group" aria-label="Show services for one church"></div><div id="xlist"></div></div></section>`}
+function renderX(){
+ $("#xchips").innerHTML=[["all","All churches","#3a0711"],...C.churches.map(ch=>[ch.id,ch.name,ch.color])].map(([k,l,col])=>`<button type="button" data-k="${k}" style="--c:${col}" aria-pressed="${xf===k}"><i></i>${esc(l)}</button>`).join("");
+ let ev=C.christmas.filter(e=>parse(e.date)>=today);
+ if(xf!=="all")ev=ev.filter(e=>e.at===xf||(e.with||[]).includes(xf));
+ ev.sort((a,b)=>(a.date+(a.start||"99")).localeCompare(b.date+(b.start||"99")));
+ if(!ev.length){$("#xlist").innerHTML=`<p class="ok">No more Christmas services listed for this church. Try a neighbouring church in the Circuit.</p>`;return}
+ const g={};ev.forEach(e=>(g[e.date]=g[e.date]||[]).push(e));
+ $("#xlist").innerHTML=Object.entries(g).map(([d,es])=>`<div class="day"><h3>${esc(long(d))}</h3>${es.map(e=>{const ch=CH[e.at],dd=parse(e.date);
+  return `<div class="ev${e.xday?" x":""}" style="--c:${ch.color}"><div class="d"><b>${e.start?t12(e.start):"All day"}</b><small>${DAYS[dd.getDay()].slice(0,3)} ${dd.getDate()}</small></div>
+  <div><div class="t">${esc(e.title)}</div><div class="m">${esc(ch.full)}${e.note?" · "+esc(e.note):""}</div></div>${e.start?`<a href="${gcal(e)}" target="_blank" rel="noopener">Add to calendar</a>`:`<span>${todo("time")}</span>`}</div>`}).join("")}</div>`).join("");
+}
+
+function sundays(){return `<section class="sec soft" id="sundays"><div class="wrap"><div class="band"></div><h2>Sunday by Sunday</h2>
+ <p class="lead">Who is leading worship at every church this week, straight from the Circuit preaching plan. No more searching through tables.</p>
+ <div class="sunhead"><div><small id="sLab"></small><div class="big" id="sDate"></div></div><div class="sun-nav"><button type="button" id="sPrev" aria-label="Previous Sunday">‹</button><button type="button" id="sNext" aria-label="Next Sunday">›</button></div></div>
+ <div class="sgrid" id="sgrid"></div></div></section>`}
+function renderS(){const p=C.plan[si];$("#sLab").textContent=p.label;$("#sDate").textContent=long(p.date);
+ $("#sPrev").disabled=si===0;$("#sNext").disabled=si===C.plan.length-1;
+ $("#sgrid").innerHTML=C.churches.map(ch=>{const rows=p.rows[ch.id];
+  if(!rows)return `<div class="sc none" style="--c:${ch.color}"><div class="ch"><i></i>${esc(ch.name)}</div><div class="tm">No service listed</div><div class="who">Join a neighbouring church this week</div></div>`;
+  return `<div class="sc" style="--c:${ch.color}"><div class="ch"><i></i>${esc(ch.name)}</div>${rows.map(r=>`<div class="tm">${t12(r[0])}</div><div class="who">${/^[A-Z][A-Z\s-]+$/.test(r[1])?(r[1]==="LA"?"Local arrangement":"Led by "+esc(lead(r[1]))):esc(r[1])}${r[3]?" · "+esc(r[3]):""}</div>${(r[2]||[]).length?`<div class="tg">${r[2].map(t=>`<span class="pill" style="--c:${ch.color}">${esc(C.tags[t]||t)}</span>`).join("")}</div>`:""}`).join("")}</div>`}).join("")}
+
+function churches(c){return `<section class="sec" id="churches"><div class="wrap"><div class="band"></div><h2>Our nine churches</h2>
+ <p class="lead">Each church has its own character and its own congregation, from Herne Hill to Vauxhall. Find the one nearest you.</p>
+ <div class="cgrid">${c.churches.map(ch=>`<article class="card cc" id="church-${ch.id}" style="--c:${ch.color}"><div class="ph"><img src="${esc(ch.photo)}" alt="${esc(ch.full)}" loading="lazy"${ch.photoPos?` style="object-position:${esc(ch.photoPos)}"`:""}><span>${esc(ch.minister)}</span></div>
+  <div class="bd"><h3>${esc(ch.full)}</h3><div class="tm">${esc(ch.sunday)}<small>Sunday worship</small></div>${ch.extra?`<p>${esc(ch.extra)}</p>`:""}<p>${esc(ch.address)}</p>${ch.buses?`<p>Buses: ${esc(ch.buses)}</p>`:""}${ch.phone?`<p>${esc(ch.phone)}</p>`:""}
+  <div class="acts"><a href="${map(ch.address)}" target="_blank" rel="noopener">Directions</a><a href="#christmas" data-xf="${ch.id}">Christmas</a></div></div></article>`).join("")}</div></div></section>`}
+
+function about(c){const P=[["Worship",I.church,"Sunday services at nine churches, plus joint Circuit services through the year.","#ff7a90"],["Serving Lambeth",I.hand,"A food bank, a winter night shelter, free legal advice and music for young people.","#f2b632"],["One family",I.people,"A Circuit choir, shared celebrations and an annual trip that brings every church together.","#5eead4"]];
+ return `<section class="about" id="about"><img class="abg" src="${esc(c.photos.aboutBg)}" alt="" loading="lazy"><div class="ashade"></div><div class="wrap"><div class="asplit"><div><div class="band"></div><h2>Who we are</h2><p class="lead">${esc(c.circuit.aboutLead)}</p>
+ <div class="pgrid">${P.map(p=>`<article class="glass pil" style="--c:${p[3]}"><span class="pn">${p[1]}</span><h3>${p[0]}</h3><p>${p[2]}</p></article>`).join("")}</div></div>
+ <figure class="show" aria-label="Photos of the Circuit family">${c.photos.people.map((p,i)=>`<img src="${esc(p.src)}" alt="${esc(p.alt)}" class="${i?"":"on"}" loading="lazy">`).join("")}<span class="dots">${c.photos.people.map((p,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</span></figure></div></div></section>`}
+
+function community(c){return `<section class="sec soft" id="community"><div class="wrap"><div class="band"></div><h2>What's on through the week</h2>
+ <p class="lead">Our churches are open far beyond Sunday morning. Come along, get support, or give an hour of your time.</p>
+ <div class="ggrid">${c.community.map(g=>`<article class="card gc" style="--c:${g.color}"><div class="gh"><h3>${esc(g.name)}</h3><p>${esc(g.when)}</p></div><div class="gb"><div class="meta"><span class="pill">${esc(g.who)}</span>${g.at?`<span class="pill">${esc(CH[g.at].name)}</span>`:`<span class="pill">Across the Circuit</span>`}</div><p>${esc(g.d)}</p>${g.cta?`<p class="cta">${esc(g.cta)}</p>`:""}</div></article>`).join("")}</div></div></section>`}
+
+function ministers(c){return `<section class="sec" id="ministers"><div class="wrap"><div class="band"></div><h2>Our ministers</h2>
+ <p class="lead">Each church has a minister with pastoral oversight. If you'd like a visit, a prayer or a conversation, get in touch.</p>
+ <div class="mgrid">${c.ministers.map(m=>{const ini=m.name.replace(/Rev\.|Dr\./g,"").trim().split(/\s+/);return `<article class="card mc"><div class="av">${esc(ini[0][0]+ini[ini.length-1][0].toUpperCase())}</div><h3>${esc(m.name)}</h3><div class="r">${esc(m.role)}</div>
+ <div class="cs">${m.churches.length?m.churches.map(id=>`<span class="pill" style="--c:${CH[id].color}">${esc(CH[id].name)}</span>`).join(""):`<span class="pill">Across the Circuit</span>`}</div>${m.email?`<a href="mailto:${esc(m.email)}">Send an email</a>`:todo("email")}</article>`}).join("")}</div></div></section>`}
+
+function news(c){const n=c.newsletter;const ins=[["Messages from our ministers","#c8102e"],["News from every church","#7c3aed"],["Christmas services","#f59e0b"],["Preaching plan","#2563eb"],["Christmas quiz and riddles","#10b981"],["Kids Zone","#db2777"]];
+ return `<section class="sec soft" id="news"><div class="wrap news"><img class="cover" src="${esc(c.photos.newsletter)}" alt="Cover of the ${esc(n.issue)} Circuit newsletter" loading="lazy">
+ <div><div class="band"></div><h2>${esc(n.title)}</h2><p class="lead" style="margin-bottom:6px"><b style="color:var(--ink)">${esc(n.issue)}</b></p><p class="lead">${esc(n.lead)}</p>
+ <div class="inside">${ins.map(i=>`<span style="--c:${i[1]}"><i></i>${i[0]}</span>`).join("")}</div>
+ <a class="btn red" href="${esc(n.link)}" target="_blank" rel="noopener">Read the newsletter</a>
+ <form class="sub" id="subF" novalidate><input type="email" id="subE" placeholder="Your email address" aria-label="Email address"><button class="btn dark" type="submit">Get it by email</button></form><div id="subM" role="status"></div></div></div></section>`}
+
+function contact(c){const o=c.circuit.office;return `<section class="sec" id="contact"><div class="wrap"><div class="band"></div><h2>Get in touch</h2>
+ <p class="lead">For anything about the Circuit, weddings, baptisms, funerals or hiring a church hall, contact the Circuit Office and we'll put you in touch with the right church.</p>
+ <div class="find"><article class="card"><p style="margin:0 0 8px;color:var(--mut);font-weight:600">${esc(o.label)}</p><p class="bigt">${esc(o.address)}</p><p style="margin-top:20px"><a class="btn dark" href="${map(o.address)}" target="_blank" rel="noopener">Open in maps</a></p></article>
+ <article class="card"><p class="bigt">${esc(o.phone)}</p><p class="bigt" style="font-size:24px;margin-top:6px">${esc(o.mobile)}</p><p style="margin-top:14px"><a href="mailto:${esc(o.email)}" style="color:var(--red);font-weight:600;word-break:break-all">${esc(o.email)}</a></p></article></div></div></section>`}
+
+function bts(){const S=[["You keep writing the newsletter","The Circuit newsletter stays exactly as it is. Send it over when it's ready.","#c8102e"],["We turn it into the website","Within 48 hours, services, news, the preaching plan and church pages are updated for you.","#7c3aed"],["Each church stays current","Church stewards can send changes by email or WhatsApp. Nobody has to learn new software.","#0d9488"]];
+ return `<section class="bts" id="kept"><div class="wrap"><span class="tagx">For the Circuit team</span><h2>A website that keeps itself up to date</h2><p class="lead">This demo was built from the Circuit's December newsletter. Every Christmas service on this page came from it. That's how it could work every quarter:</p>
+ <div class="steps">${S.map((s,i)=>`<div class="step" style="--c:${s[2]}"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("")}</div></div></section>`}
+
+function render(c){C=c;c.churches.forEach(ch=>CH[ch.id]=ch);
+ const i=c.plan.findIndex(p=>parse(p.date)>=today);si=i<0?c.plan.length-1:i;
+ $("#app").innerHTML=hero(c)+christmas(c)+churches(c)+sundays()+about(c)+community(c)+ministers(c)+news(c)+contact(c)+bts();
+ $("#ftA").textContent=c.circuit.office.address+" · "+c.circuit.office.phone;$("#ftD").textContent=c.circuit.denomination+" · "+c.circuit.charity;
+ renderX();renderS();
+ $("#xchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;xf=b.dataset.k;renderX()});
+ document.querySelectorAll("[data-xf]").forEach(a=>a.addEventListener("click",()=>{xf=a.dataset.xf;renderX()}));
+ $("#sPrev").addEventListener("click",()=>{si--;renderS()});$("#sNext").addEventListener("click",()=>{si++;renderS()});
+ $("#subF").addEventListener("submit",e=>{e.preventDefault();const v=$("#subE").value.trim();$("#subM").innerHTML=/.+@.+\..+/.test(v)?`<p class="ok">Thank you. The next Circuit News will come to ${esc(v)}. <small>Demo: nothing has been sent.</small></p>`:`<p class="ok">Please enter a valid email address.</p>`});
+ const s=$(".show");if(s&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const im=[...s.querySelectorAll("img")],dt=[...s.querySelectorAll(".dots i")];let k=0;setInterval(()=>{im[k].classList.remove("on");dt[k].classList.remove("on");k=(k+1)%im.length;im[k].classList.add("on");dt[k].classList.add("on")},4500)}
+}
+fetch("content.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(render).catch(()=>{$("#app").innerHTML='<section class="sec"><div class="wrap"><p class="lead">The page content could not be loaded. Please refresh.</p></div></section>'});
+}
+</script>
+</body>
+</html>

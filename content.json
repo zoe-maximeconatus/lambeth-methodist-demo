@@ -1,0 +1,149 @@
+{
+  "circuit": {
+    "name": "Lambeth Methodist Circuit",
+    "short": "Lambeth Methodist",
+    "area": "Nine churches across Lambeth",
+    "tagline": "Nine churches, one circuit, one family",
+    "highlight": "one family",
+    "intro": "Since 2020, Methodists across the London Borough of Lambeth have worshipped and served together as one Circuit. From Lambeth Walk to Streatham, there is a church near you, and a warm welcome every Sunday.",
+    "aboutLead": "The 1st of September 2020 marked an important date for Methodism in Lambeth: for the first time, all Methodists across the borough were united in one Circuit. Lambeth is one of the most diverse and vibrant parts of London. We are now nine churches, but one circuit, working and witnessing to our faith with one voice.",
+    "office": {
+      "label": "Lambeth Methodist Circuit Office",
+      "address": "c/o Clapham Methodist Church, Nelson's Row, London SW4 7JR",
+      "phone": "020 8674 4306",
+      "mobile": "07337 239184",
+      "email": "lambethmethodistcircuitadmin@btconnect.com"
+    },
+    "denomination": "The Methodist Church · London District",
+    "charity": "Registered charity 1175488"
+  },
+  "theme": { "deep": "#3a0711", "main": "#c8102e", "gold": "#f2b632" },
+  "special": {
+    "label": "Join us on Christmas Day",
+    "highlight": "Christmas Day",
+    "date": "Friday 25th December",
+    "time": "From 10am",
+    "sub": "Six services across the Circuit"
+  },
+  "photos": {
+    "logo": "images/logo.png",
+    "aboutBg": "images/sm.jpg",
+    "people": [
+      { "src": "images/fam2.jpg", "alt": "Members gathered at the front of church at Christmas" },
+      { "src": "images/cong2.jpg", "alt": "A congregation singing together" },
+      { "src": "images/hymn.jpg", "alt": "Steel pans playing outside a Methodist church" },
+      { "src": "images/cong4.jpg", "alt": "Church members celebrating together around a cake" },
+      { "src": "images/group.jpg", "alt": "Circuit members on the annual trip" }
+    ],
+    "newsletter": "images/newsletter.jpg"
+  },
+  "churches": [
+    { "id": "bh", "name": "Brixton Hill", "full": "Brixton Hill Methodist Church", "address": "Corner of Elm Park & Brixton Hill, London SW2 2TX", "photo": "images/bh.jpg", "color": "#e0245e",
+      "sunday": "11am", "extra": "Sunday School 11:15am (2nd & 4th Sunday)", "minister": "Rev. Claudia Lupi", "phone": "", "buses": "45, 59, 109, 118, 133, 159, 250, 333",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/brixton-hill-methodist-church" },
+    { "id": "cl", "name": "Clapham", "full": "Clapham Methodist Church", "address": "121 Clapham High Street, London SW4 7JR", "photo": "images/cl.jpg", "color": "#7c3aed",
+      "sunday": "11am", "extra": "Evening service 6pm (on Zoom) · Sunday School 11:15am (2nd & 4th Sunday)", "minister": "Rev. Dr. Paulo Bessa da Silva", "phone": "020 7622 2617", "buses": "",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/clapham-methodist-church" },
+    { "id": "lw", "name": "Lambeth Walk", "full": "Lambeth Walk Methodist Church", "address": "1 Lambeth Walk, London SE11 4DU", "photo": "images/lw.jpg", "color": "#f59e0b", "photoPos": "center 40%",
+      "sunday": "10am", "extra": "", "minister": "Rev. Sue Shortman", "phone": "", "buses": "3, 159",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/lambeth-walk" },
+    { "id": "mr", "name": "Mostyn Road", "full": "Mostyn Road Methodist Church", "address": "Corner of Mostyn Road & St Lawrence Way, London SW9 6PH", "photo": "images/mr.jpg", "color": "#0ea5e9",
+      "sunday": "11am", "extra": "Services on selected Sundays: see Sunday by Sunday", "minister": "Rev. Claudia Lupi", "phone": "", "buses": "3, 59, 133, 159, 415",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/mostyn-road-methodist-church" },
+    { "id": "rr", "name": "Railton Road", "full": "Railton Road Methodist Church", "address": "141 Railton Road, Herne Hill, London SE24 0LT", "photo": "images/rr.jpg", "color": "#10b981",
+      "sunday": "11am", "extra": "Bible Study Tuesday 11am", "minister": "Rev. Lena Ali", "phone": "", "buses": "3, 35, 37, 196, 322, 415, 432",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/railton-roal-methodist-church" },
+    { "id": "sp", "name": "Springfield", "full": "Springfield Methodist Church", "address": "200 Wandsworth Road, London SW8 2JU", "photo": "images/sp.jpg", "color": "#f97316",
+      "sunday": "10:30am", "extra": "Prayer and Bible Study Thursday 7pm", "minister": "Rev. Sue Shortman", "phone": "020 7622 4438", "buses": "77, 87, 196, 452, P5 · Nine Elms and Vauxhall stations",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/springfield-methodist-church" },
+    { "id": "st", "name": "Stockwell", "full": "Stockwell Methodist Church", "address": "Jeffreys Road, Stockwell, London SW4 6QX", "photo": "images/st.jpg", "color": "#2563eb",
+      "sunday": "10:30am", "extra": "Bible Study Wednesday 7:30pm (on Zoom)", "minister": "Rev. Dr. Paulo Bessa da Silva", "phone": "020 7498 2196", "buses": "50, 88, 155, 345, P5 · Stockwell and Clapham High Street stations",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/stockwell-methodist-church" },
+    { "id": "sm", "name": "Streatham", "full": "Streatham Methodist Church", "address": "101 Riggindale Road, London SW16 1QH", "photo": "images/sm.jpg", "color": "#db2777",
+      "sunday": "10:30am", "extra": "Junior Church 10:45am", "minister": "Rev. Claudia Lupi", "phone": "", "buses": "57, 201, 333",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/streatham-methodist-church" },
+    { "id": "th", "name": "Tulse Hill", "full": "Tulse Hill Methodist Church", "address": "138 Christchurch Road, London SW2 3DQ", "photo": "images/th.jpg", "color": "#0d9488",
+      "sunday": "10:30am", "extra": "Junior Church 10:30am · Choir practice Thursday 7pm", "minister": "Rev. Lena Ali", "phone": "", "buses": "2, 201, 415, 432, P13",
+      "page": "https://www.lambethmethodistcircuit.org.uk/our-churches/tulse-hill-methodist-church" }
+  ],
+  "christmas": [
+    { "date": "2026-12-12", "start": "18:00", "end": "20:00", "at": "bh", "title": "Christmas Dinner" },
+    { "date": "2026-12-12", "start": "", "end": "", "at": "cl", "title": "Christmas Bazaar" },
+    { "date": "2026-12-13", "start": "16:00", "end": "17:30", "at": "bh", "title": "Christmas Concert by South London Symphonic Wind", "note": "Free entry and snacks" },
+    { "date": "2026-12-13", "start": "11:00", "end": "12:30", "at": "cl", "title": "Gift Service" },
+    { "date": "2026-12-13", "start": "10:30", "end": "12:00", "at": "sm", "title": "Carol Service" },
+    { "date": "2026-12-13", "start": "11:00", "end": "12:30", "at": "rr", "title": "Carol Service" },
+    { "date": "2026-12-19", "start": "12:00", "end": "14:00", "at": "mr", "title": "Carol Service" },
+    { "date": "2026-12-19", "start": "15:00", "end": "16:30", "at": "cl", "title": "Christingle Service and Christmas Celebration", "note": "With Saturday Sunbeams, for all the family" },
+    { "date": "2026-12-20", "start": "10:30", "end": "12:00", "at": "th", "title": "Carol Service" },
+    { "date": "2026-12-20", "start": "15:00", "end": "16:30", "at": "lw", "title": "Community Carols", "note": "No morning service today" },
+    { "date": "2026-12-20", "start": "18:00", "end": "19:30", "at": "bh", "title": "Carol Service" },
+    { "date": "2026-12-20", "start": "18:00", "end": "19:30", "at": "cl", "title": "Churches Together in Clapham Service" },
+    { "date": "2026-12-24", "start": "16:00", "end": "17:00", "at": "lw", "title": "Crib Service", "note": "Perfect for young children" },
+    { "date": "2026-12-24", "start": "23:15", "end": "00:30", "at": "cl", "with": ["sp", "st"], "title": "Christmas Eve Holy Communion", "note": "Joint service for Clapham, Springfield and Stockwell" },
+    { "date": "2026-12-25", "start": "10:00", "end": "11:30", "at": "bh", "title": "Christmas Day Service", "xday": true },
+    { "date": "2026-12-25", "start": "10:00", "end": "11:30", "at": "lw", "title": "Family Christmas", "xday": true },
+    { "date": "2026-12-25", "start": "10:00", "end": "11:30", "at": "th", "title": "Christmas Day Service", "xday": true },
+    { "date": "2026-12-25", "start": "10:30", "end": "12:00", "at": "st", "with": ["sp"], "title": "Christmas Day Service", "note": "Springfield joins Stockwell", "xday": true },
+    { "date": "2026-12-25", "start": "11:00", "end": "12:30", "at": "cl", "title": "Christmas Day Service", "xday": true },
+    { "date": "2026-12-25", "start": "11:00", "end": "12:30", "at": "sm", "title": "Christmas Day Service", "xday": true },
+    { "date": "2026-12-31", "start": "21:00", "end": "00:15", "at": "sm", "title": "Watchnight Service", "note": "Jointly organised with the Presbyterians" },
+    { "date": "2026-12-31", "start": "22:30", "end": "00:15", "at": "cl", "with": ["sp", "st"], "title": "Watchnight and New Year's Eve Service", "note": "Joint service for Clapham, Springfield and Stockwell" },
+    { "date": "2026-12-31", "start": "23:00", "end": "00:15", "at": "bh", "title": "New Year's Eve Service", "note": "Come from 9pm to socialise first" }
+  ],
+  "leaders": {
+    "LUPI": "Rev. Claudia Lupi", "DA SILVA": "Rev. Dr. Paulo Bessa da Silva", "LENA ALI": "Rev. Lena Ali", "SHORTMAN": "Rev. Sue Shortman", "ASHWORTH": "Rev. Gordon Ashworth", "LA": "Local arrangement"
+  },
+  "tags": { "HC": "Holy Communion", "CS": "Carol Service", "COV": "Covenant Sunday", "AA": "All Age" },
+  "plan": [
+    { "date": "2026-12-20", "label": "4th Sunday of Advent", "rows": {
+      "bh": [["11:00", "LUPI", ["HC"]], ["18:00", "Carol Service"]], "cl": [["11:00", "DA SILVA"], ["18:00", "Carol Service"]], "lw": [["15:00", "Community Carols", [], "No morning service"]],
+      "rr": [["11:00", "AMOAH-ARKO"]], "sp": [["10:30", "SOBOGUN"]], "st": [["10:30", "SACKEY"]], "sm": [["10:30", "SMYTH"]], "th": [["10:30", "LENA ALI", ["HC", "CS"]]] } },
+    { "date": "2026-12-27", "label": "First Sunday of Christmas", "rows": {
+      "bh": [["11:00", "KYEI"]], "cl": [["11:00", "OYELEDUN"]], "lw": [["10:00", "LA"]], "mr": [["11:00", "DORMON"]],
+      "rr": [["11:00", "LENA ALI"]], "sp": [["10:30", "SHORTMAN"]], "st": [["10:30", "DA SILVA"]], "sm": [["10:30", "LUPI"]], "th": [["10:30", "SACKEY"]] } },
+    { "date": "2027-01-03", "label": "Second Sunday of Christmas", "rows": {
+      "bh": [["11:00", "LUPI"]], "cl": [["11:00", "DA SILVA", ["HC", "COV"]]], "lw": [["10:00", "SHORTMAN", ["COV"]]],
+      "rr": [["11:00", "LENA ALI", ["HC", "COV"]]], "sp": [["10:30", "OVENDEN"]], "st": [["10:30", "AMOAH-ARKO"]], "sm": [["10:30", "WEST"]], "th": [["10:30", "SMYTH"]] } },
+    { "date": "2027-01-10", "label": "Sunday after Epiphany", "rows": {
+      "bh": [["11:00", "OYELEDUN"]], "cl": [["11:00", "AMOAH-ARKO"]], "lw": [["10:00", "ASHWORTH"]],
+      "rr": [["11:00", "GYESI"]], "sp": [["10:30", "SHORTMAN", ["COV"]]], "st": [["10:30", "DA SILVA"]], "sm": [["10:30", "LUPI", ["HC", "COV"]]], "th": [["10:30", "LENA ALI", ["HC", "COV"]]] } },
+    { "date": "2027-01-17", "label": "Second Sunday in Ordinary Time", "rows": {
+      "bh": [["11:00", "LUPI", ["HC", "COV"]]], "cl": [["11:00", "DA SILVA"]], "lw": [["10:00", "SHORTMAN"]],
+      "rr": [["11:00", "LA"]], "sp": [["10:30", "KYEI"]], "st": [["10:30", "SMYTH"]], "sm": [["10:30", "OYELEDUN"]], "th": [["10:30", "LENA ALI"]] } },
+    { "date": "2027-01-24", "label": "Third Sunday in Ordinary Time", "rows": {
+      "bh": [["11:00", "SMYTH"]], "cl": [["11:00", "SOBOGUN"], ["18:00", "DA SILVA", ["HC"]]], "lw": [["10:00", "WEST"]],
+      "rr": [["11:00", "OYELEDUN"]], "sp": [["10:30", "SHORTMAN"]], "st": [["10:30", "DA SILVA"]], "sm": [["10:30", "LUPI"]], "th": [["10:30", "LA"]] } },
+    { "date": "2027-01-31", "label": "Fourth Sunday in Ordinary Time", "rows": {
+      "bh": [["11:00", "LA"]], "cl": [["11:00", "OYELEDUN"]], "lw": [["10:00", "SHORTMAN"]], "mr": [["11:00", "LUPI", ["HC"]]],
+      "rr": [["11:00", "LENA ALI"]], "sp": [["10:30", "SMYTH"]], "st": [["10:30", "LA"]], "sm": [["10:30", "MOORE"]], "th": [["10:30", "TACKIE-YARBOI"]] } }
+  ],
+  "community": [
+    { "name": "Food Bank and Advice Hub", "at": "bh", "when": "Every Wednesday, 11am to 1pm", "who": "Anyone who needs support", "color": "#e0245e",
+      "d": "A Trussell Trust food bank in the church foyer, with professional advice on benefits and money, refreshments, a warm space and the chance to chat. Donations of tins, pasta, rice and cereals are always welcome." },
+    { "name": "Robes Project winter shelter", "at": "bh", "when": "Winter months", "who": "Volunteers needed", "color": "#7c3aed",
+      "d": "Practical support, warmth, shelter and hospitality for people experiencing homelessness. Help is needed with night duties, cooking and cleaning. No special skills needed, just a willing heart.",
+      "cta": "Contact Kizzie on 07957 519 620 to volunteer" },
+    { "name": "Clapham Music Project", "at": "cl", "when": "Mondays, 6:30pm", "who": "Children and young people", "color": "#f59e0b",
+      "d": "Rehearsals, workshops and performances that help young people develop their musical talents, build confidence and make lasting friendships." },
+    { "name": "Lambeth Circuit Choir", "at": "bh", "when": "Second Sunday of the month, 4pm to 5pm", "who": "Singers from every church", "color": "#0ea5e9",
+      "d": "Singers from across the Circuit rehearse together at Brixton Hill." },
+    { "name": "Free Legal Advice", "at": "sp", "when": "Tuesdays, doors 7pm for 7:30pm", "who": "Open to all", "color": "#10b981",
+      "d": "A free legal advice session at Springfield Methodist Church on Wandsworth Road." },
+    { "name": "Bible study and prayer", "at": "", "when": "Through the week, in person and on Zoom", "who": "Everyone welcome", "color": "#2563eb",
+      "d": "Railton Road, Tuesday 11am · Stockwell, Wednesday 7:30pm on Zoom · Springfield, Thursday 7pm · Springfield and Stockwell prayer meeting, Thursday 7:30pm on Zoom · Brixton Hill, third Sunday 6pm on Zoom." }
+  ],
+  "ministers": [
+    { "name": "Rev. Dr. Paulo Bessa da Silva", "role": "Superintendent Minister", "churches": ["cl", "st"], "email": "paulo.bessa@methodist.org.uk" },
+    { "name": "Rev. Claudia Lupi", "role": "Minister", "churches": ["bh", "sm", "mr"], "email": "" },
+    { "name": "Rev. Lena Ali", "role": "Minister", "churches": ["rr", "th"], "email": "lenaali59@aol.com" },
+    { "name": "Rev. Sue Shortman", "role": "Minister", "churches": ["lw", "sp"], "email": "sue.shortman@methodist.org.uk" },
+    { "name": "Rev. Gordon Ashworth", "role": "Supernumerary Minister", "churches": [], "email": "gordonashworth@hotmail.co.uk" }
+  ],
+  "newsletter": {
+    "title": "Circuit News",
+    "issue": "December 2026 to February 2027",
+    "lead": "Christmas messages from our ministers, news from every church, the preaching plan, special services, a Christmas quiz and the Kids Zone.",
+    "link": "https://www.lambethmethodistcircuit.org.uk/preaching-plan--newsletter"
+  }
+}
